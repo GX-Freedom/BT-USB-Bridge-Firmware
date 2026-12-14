@@ -1,0 +1,7 @@
+{
+  "name": "bridge_core",
+  "version": "0.1.5",
+  "description": "BT-USB-Bridge 순수 C++ 코어 (Arduino 의존 없음)",
+  "platforms": "*",
+  "frameworks": "*"
+}

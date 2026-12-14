@@ -1,0 +1,4 @@
+.pio/
+firmware/include/secrets.h
+firmware/test/host/build/
+firmware/test/host/harness
